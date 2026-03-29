@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\ata-g\\Desktop\\projects\\boosterChallenge6\\server\\logs\\.2f3db84e5b42645039c2e1abc967c973c318011c-audit.json",
+    "files": [
+        {
+            "date": 1774767147982,
+            "name": "C:\\Users\\ata-g\\Desktop\\projects\\boosterChallenge6\\server\\logs\\error-2026-03-29.log",
+            "hash": "841d030a3413bdfd615989ae8d0567f819b170080f37b929fc3328d05a828e59"
+        }
+    ],
+    "hashType": "sha256"
+}

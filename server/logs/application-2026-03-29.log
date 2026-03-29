@@ -1,0 +1,26 @@
+{"context":"NestFactory","level":"info","message":"Starting Nest application...","timestamp":"2026-03-29T06:52:28.196Z"}
+{"context":"InstanceLoader","level":"info","message":"AppModule dependencies initialized","timestamp":"2026-03-29T06:52:28.211Z"}
+{"context":"InstanceLoader","level":"info","message":"PrismaModule dependencies initialized","timestamp":"2026-03-29T06:52:28.214Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigHostModule dependencies initialized","timestamp":"2026-03-29T06:52:28.216Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigModule dependencies initialized","timestamp":"2026-03-29T06:52:28.218Z"}
+{"context":"InstanceLoader","level":"info","message":"JobsModule dependencies initialized","timestamp":"2026-03-29T06:52:28.223Z"}
+{"context":"RoutesResolver","level":"info","message":"JobsController {/api/pdf-jobs}:","timestamp":"2026-03-29T06:52:28.253Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/pdf-jobs, POST} route","timestamp":"2026-03-29T06:52:28.256Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/pdf-jobs, GET} route","timestamp":"2026-03-29T06:52:28.258Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/pdf-jobs/:id, GET} route","timestamp":"2026-03-29T06:52:28.259Z"}
+{"context":"NestApplication","level":"info","message":"Nest application successfully started","timestamp":"2026-03-29T06:52:28.345Z"}
+{"context":"HTTP","level":"info","message":"GET /api/pdf-jobs 304 - 12ms","timestamp":"2026-03-29T06:52:58.290Z"}
+{"context":"HTTP","level":"info","message":"GET /api/static/generated-files/document-3.pdf 304 - 3ms","timestamp":"2026-03-29T06:53:45.211Z"}
+{"context":"HTTP","level":"info","message":"GET /api/pdf-jobs 304 - 3ms","timestamp":"2026-03-29T06:53:49.379Z"}
+{"context":"HTTP","level":"info","message":"GET /api/static/generated-files/document-3.pdf 304 - 1ms","timestamp":"2026-03-29T06:53:51.998Z"}
+{"context":"NestFactory","level":"info","message":"Starting Nest application...","timestamp":"2026-03-29T10:28:51.656Z"}
+{"context":"InstanceLoader","level":"info","message":"AppModule dependencies initialized","timestamp":"2026-03-29T10:28:51.671Z"}
+{"context":"InstanceLoader","level":"info","message":"PrismaModule dependencies initialized","timestamp":"2026-03-29T10:28:51.674Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigHostModule dependencies initialized","timestamp":"2026-03-29T10:28:51.676Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigModule dependencies initialized","timestamp":"2026-03-29T10:28:51.678Z"}
+{"context":"InstanceLoader","level":"info","message":"JobsModule dependencies initialized","timestamp":"2026-03-29T10:28:51.683Z"}
+{"context":"RoutesResolver","level":"info","message":"JobsController {/api/pdf-jobs}:","timestamp":"2026-03-29T10:28:51.710Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/pdf-jobs, POST} route","timestamp":"2026-03-29T10:28:51.713Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/pdf-jobs, GET} route","timestamp":"2026-03-29T10:28:51.714Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/pdf-jobs/:id, GET} route","timestamp":"2026-03-29T10:28:51.715Z"}
+{"context":"NestApplication","level":"info","message":"Nest application successfully started","timestamp":"2026-03-29T10:28:51.799Z"}

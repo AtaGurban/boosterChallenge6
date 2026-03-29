@@ -1,0 +1,21 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model JobRecord {
+  id         String   @id @default(uuid())
+  jobId      String   @unique
+  status     String   @default("pending")
+  text       String
+  fileName   String?
+  publicUrl  String?
+  sizeBytes  Int?
+  error      String?
+  createdAt  DateTime @default(now())
+  finishedAt DateTime?
+}
